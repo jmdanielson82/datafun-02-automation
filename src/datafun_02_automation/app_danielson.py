@@ -75,15 +75,14 @@ def write_text_file(path: Path, content: str) -> None:
 def create_files_from_numeric_range() -> None:
     """Create a yearly report file for each year from 2023 to 2026."""
 
-
     for year in range(2023, 2027):
         report_filename = f"Danielson_{year}.txt"
         with open(report_filename, "w") as report_file:
             report_file.write(
-            f"DataFun Automation Project\n"
-            f"Author: Danielson\n"
-            f"Yearly Progress Report for {year}\n"
-        )
+                f"DataFun Automation Project\n"
+                f"Author: Danielson\n"
+                f"Yearly Progress Report for {year}\n"
+            )
         print(f"Created file: {report_filename}")
 
 
@@ -93,7 +92,14 @@ def create_files_from_numeric_range() -> None:
 def create_files_from_list() -> None:
     """Create one text file for each math course and label it as final scores."""
 
-    math_courses = ["Algebra 1", "Algebra 2", "Geometry", "Pre Calculus", "Calculus", "Statistics"]
+    math_courses = [
+        "Algebra 1",
+        "Algebra 2",
+        "Geometry",
+        "Pre Calculus",
+        "Calculus",
+        "Statistics",
+    ]
 
     for course in math_courses:
         course_filename = f"Danielson_{course}.txt"
@@ -105,15 +111,20 @@ def create_files_from_list() -> None:
         print(f"Math Course Final Score Report: {course_filename}")
 
 
-
-
 # === DECLARE REPETITION FUNCTION 3: USING LIST COMPREHENSION ===
 
 
 def create_files_using_list_comprehension() -> None:
     """Generate yearly math course summary files using a list comprehension for data transformation."""
 
-    original_courses = ["Algebra 1", "Algebra 2", "Geometry", "Pre-Calculus", "Calculus", "Statistics"]
+    original_courses = [
+        "Algebra 1",
+        "Algebra 2",
+        "Geometry",
+        "Pre-Calculus",
+        "Calculus",
+        "Statistics",
+    ]
 
     # List comprehension to transform course names into safe filenames
     transformed_courses = [f"Honors_{course}" for course in original_courses]
@@ -121,18 +132,14 @@ def create_files_using_list_comprehension() -> None:
     for course in transformed_courses:
         report_filename = f"Danielson_{course}.txt"
         with open(report_filename, "w") as report_file:
-            report_file.write(
-                f"Instructor: Danielson\n"
-                f"Course: {course}\n"
-            )
+            report_file.write(f"Instructor: Danielson\n" f"Course: {course}\n")
 
         print(f"Created Honors Course report file: {report_filename}")
 
 
-
 # === DECLARE REPETITION FUNCTION 4: WHILE LOOP (PERIODIC) ===
 
-import time
+
 
 def create_files_periodically() -> None:
     """Create a series of tutoring session files with a short delay between each creation."""
@@ -149,10 +156,8 @@ def create_files_periodically() -> None:
         )
 
         write_text_file(path, content)
-        LOG.info(f"Waiting 10 seconds...")
+        LOG.info("Waiting 10 seconds...")
         time.sleep(10)
-
-
 
 
 # === DEFINE THE MAIN FUNCTION ===
