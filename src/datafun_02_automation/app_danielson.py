@@ -19,7 +19,7 @@ Practice key Python skills:
 OBS:
   This is your file to practice and customize.
   Find the TODO comments, and as you complete each task, remove the TODO note.
-
+"""
 # === DECLARE IMPORTS (BRING IN FREE CODE) ===
 
 import logging
