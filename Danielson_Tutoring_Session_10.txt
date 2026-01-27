@@ -1,0 +1,4 @@
+Instructor: Danielson
+Tutoring Session: 10
+Topic: Math Support
+Notes: Created with a time delay between files.

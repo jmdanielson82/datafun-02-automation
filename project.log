@@ -1,0 +1,418 @@
+2026-01-26 14:34:46 | INFO | P02 | === RUN START ===
+2026-01-26 14:34:46 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-26 14:34:46 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-26 14:34:46 | INFO | P02 | python=3.14.2
+2026-01-26 14:34:46 | INFO | P02 | os=Windows 11
+2026-01-26 14:34:46 | INFO | P02 | shell=powershell
+2026-01-26 14:34:46 | INFO | P02 | cwd=.
+2026-01-26 14:34:46 | INFO | P02 | github_actions=False
+2026-01-26 14:34:46 | INFO | P02 | START main()
+2026-01-26 14:34:46 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-26 14:34:46 | INFO | P02 | Starting quarter: 1
+2026-01-26 14:34:46 | INFO | P02 | Ending quarter: 4
+2026-01-26 14:34:46 | INFO | P02 | WROTE file: case_quarter_1.txt
+2026-01-26 14:34:46 | INFO | P02 | WROTE file: case_quarter_2.txt
+2026-01-26 14:34:46 | INFO | P02 | WROTE file: case_quarter_3.txt
+2026-01-26 14:34:46 | INFO | P02 | WROTE file: case_quarter_4.txt
+2026-01-26 14:34:46 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-26 14:34:46 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 14:34:46 | INFO | P02 | WROTE file: case_dog.txt
+2026-01-26 14:34:46 | INFO | P02 | WROTE file: case_cat.txt
+2026-01-26 14:34:46 | INFO | P02 | WROTE file: case_fish.txt
+2026-01-26 14:34:46 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-26 14:34:46 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-26 14:34:46 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-26 14:34:46 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-26 14:34:46 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 14:34:46 | INFO | P02 | WROTE file: case_favorite_dog.txt
+2026-01-26 14:34:46 | INFO | P02 | WROTE file: case_favorite_cat.txt
+2026-01-26 14:34:46 | INFO | P02 | WROTE file: case_favorite_fish.txt
+2026-01-26 14:34:46 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-26 14:34:46 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-26 14:34:46 | INFO | P02 | Waiting seconds between files: 1
+2026-01-26 14:34:46 | INFO | P02 | Number of files to create: 3
+2026-01-26 14:34:46 | INFO | P02 | WROTE file: case_01.txt
+2026-01-26 14:34:46 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 14:34:47 | INFO | P02 | WROTE file: case_02.txt
+2026-01-26 14:34:47 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 14:34:48 | INFO | P02 | WROTE file: case_03.txt
+2026-01-26 14:34:48 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 14:34:49 | INFO | P02 | END main()
+2026-01-26 14:36:05 | INFO | P02 | === RUN START ===
+2026-01-26 14:36:05 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-26 14:36:05 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-26 14:36:05 | INFO | P02 | python=3.14.2
+2026-01-26 14:36:05 | INFO | P02 | os=Windows 11
+2026-01-26 14:36:05 | INFO | P02 | shell=powershell
+2026-01-26 14:36:05 | INFO | P02 | cwd=.
+2026-01-26 14:36:05 | INFO | P02 | github_actions=False
+2026-01-26 14:36:05 | INFO | P02 | START main()
+2026-01-26 14:36:05 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-26 14:36:05 | INFO | P02 | Starting quarter: 1
+2026-01-26 14:36:05 | INFO | P02 | Ending quarter: 4
+2026-01-26 14:36:05 | INFO | P02 | WROTE file: case_quarter_1.txt
+2026-01-26 14:36:05 | INFO | P02 | WROTE file: case_quarter_2.txt
+2026-01-26 14:36:05 | INFO | P02 | WROTE file: case_quarter_3.txt
+2026-01-26 14:36:05 | INFO | P02 | WROTE file: case_quarter_4.txt
+2026-01-26 14:36:05 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-26 14:36:05 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 14:36:05 | INFO | P02 | WROTE file: case_dog.txt
+2026-01-26 14:36:05 | INFO | P02 | WROTE file: case_cat.txt
+2026-01-26 14:36:05 | INFO | P02 | WROTE file: case_fish.txt
+2026-01-26 14:36:05 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-26 14:36:05 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-26 14:36:05 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-26 14:36:05 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-26 14:36:05 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 14:36:05 | INFO | P02 | WROTE file: case_favorite_dog.txt
+2026-01-26 14:36:05 | INFO | P02 | WROTE file: case_favorite_cat.txt
+2026-01-26 14:36:05 | INFO | P02 | WROTE file: case_favorite_fish.txt
+2026-01-26 14:36:05 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-26 14:36:05 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-26 14:36:05 | INFO | P02 | Waiting seconds between files: 1
+2026-01-26 14:36:05 | INFO | P02 | Number of files to create: 3
+2026-01-26 14:36:05 | INFO | P02 | WROTE file: case_01.txt
+2026-01-26 14:36:05 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 14:36:06 | INFO | P02 | WROTE file: case_02.txt
+2026-01-26 14:36:06 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 14:36:07 | INFO | P02 | WROTE file: case_03.txt
+2026-01-26 14:36:07 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 14:36:08 | INFO | P02 | END main()
+2026-01-26 14:37:11 | INFO | P02 | === RUN START ===
+2026-01-26 14:37:11 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-26 14:37:11 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-26 14:37:11 | INFO | P02 | python=3.14.2
+2026-01-26 14:37:11 | INFO | P02 | os=Windows 11
+2026-01-26 14:37:11 | INFO | P02 | shell=powershell
+2026-01-26 14:37:11 | INFO | P02 | cwd=.
+2026-01-26 14:37:11 | INFO | P02 | github_actions=False
+2026-01-26 14:37:11 | INFO | P02 | START main()
+2026-01-26 14:37:11 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-26 14:37:11 | INFO | P02 | Starting quarter: 1
+2026-01-26 14:37:11 | INFO | P02 | Ending quarter: 4
+2026-01-26 14:37:11 | INFO | P02 | WROTE file: case_quarter_1.txt
+2026-01-26 14:37:11 | INFO | P02 | WROTE file: case_quarter_2.txt
+2026-01-26 14:37:11 | INFO | P02 | WROTE file: case_quarter_3.txt
+2026-01-26 14:37:11 | INFO | P02 | WROTE file: case_quarter_4.txt
+2026-01-26 14:37:11 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-26 14:37:11 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 14:37:11 | INFO | P02 | WROTE file: case_dog.txt
+2026-01-26 14:37:11 | INFO | P02 | WROTE file: case_cat.txt
+2026-01-26 14:37:11 | INFO | P02 | WROTE file: case_fish.txt
+2026-01-26 14:37:11 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-26 14:37:11 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-26 14:37:11 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-26 14:37:11 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-26 14:37:11 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 14:37:11 | INFO | P02 | WROTE file: case_favorite_dog.txt
+2026-01-26 14:37:11 | INFO | P02 | WROTE file: case_favorite_cat.txt
+2026-01-26 14:37:11 | INFO | P02 | WROTE file: case_favorite_fish.txt
+2026-01-26 14:37:11 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-26 14:37:11 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-26 14:37:11 | INFO | P02 | Waiting seconds between files: 1
+2026-01-26 14:37:11 | INFO | P02 | Number of files to create: 3
+2026-01-26 14:37:11 | INFO | P02 | WROTE file: case_01.txt
+2026-01-26 14:37:11 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 14:37:12 | INFO | P02 | WROTE file: case_02.txt
+2026-01-26 14:37:12 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 14:37:13 | INFO | P02 | WROTE file: case_03.txt
+2026-01-26 14:37:13 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 14:37:14 | INFO | P02 | END main()
+2026-01-26 14:54:48 | INFO | P02 | === RUN START ===
+2026-01-26 14:54:48 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-26 14:54:48 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-26 14:54:48 | INFO | P02 | python=3.14.2
+2026-01-26 14:54:48 | INFO | P02 | os=Windows 11
+2026-01-26 14:54:48 | INFO | P02 | shell=powershell
+2026-01-26 14:54:48 | INFO | P02 | cwd=.
+2026-01-26 14:54:48 | INFO | P02 | github_actions=False
+2026-01-26 14:54:48 | INFO | P02 | START main()
+2026-01-26 14:54:48 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-26 14:54:48 | INFO | P02 | Starting quarter: 1
+2026-01-26 14:54:48 | INFO | P02 | Ending quarter: 4
+2026-01-26 14:54:48 | INFO | P02 | WROTE file: case_quarter_1.txt
+2026-01-26 14:54:48 | INFO | P02 | WROTE file: case_quarter_2.txt
+2026-01-26 14:54:48 | INFO | P02 | WROTE file: case_quarter_3.txt
+2026-01-26 14:54:48 | INFO | P02 | WROTE file: case_quarter_4.txt
+2026-01-26 14:54:48 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-26 14:54:48 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 14:54:48 | INFO | P02 | WROTE file: case_dog.txt
+2026-01-26 14:54:48 | INFO | P02 | WROTE file: case_cat.txt
+2026-01-26 14:54:48 | INFO | P02 | WROTE file: case_fish.txt
+2026-01-26 14:54:48 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-26 14:54:48 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-26 14:54:48 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-26 14:54:48 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-26 14:54:48 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 14:54:48 | INFO | P02 | WROTE file: case_favorite_dog.txt
+2026-01-26 14:54:48 | INFO | P02 | WROTE file: case_favorite_cat.txt
+2026-01-26 14:54:48 | INFO | P02 | WROTE file: case_favorite_fish.txt
+2026-01-26 14:54:48 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-26 14:54:48 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-26 14:54:48 | INFO | P02 | Waiting seconds between files: 1
+2026-01-26 14:54:48 | INFO | P02 | Number of files to create: 3
+2026-01-26 14:54:48 | INFO | P02 | WROTE file: case_01.txt
+2026-01-26 14:54:48 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 14:54:49 | INFO | P02 | WROTE file: case_02.txt
+2026-01-26 14:54:49 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 14:54:50 | INFO | P02 | WROTE file: case_03.txt
+2026-01-26 14:54:50 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 14:54:51 | INFO | P02 | END main()
+2026-01-26 22:26:07 | INFO | P02 | === RUN START ===
+2026-01-26 22:26:07 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-26 22:26:07 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-26 22:26:07 | INFO | P02 | python=3.14.2
+2026-01-26 22:26:07 | INFO | P02 | os=Windows 11
+2026-01-26 22:26:07 | INFO | P02 | shell=powershell
+2026-01-26 22:26:07 | INFO | P02 | cwd=.
+2026-01-26 22:26:07 | INFO | P02 | github_actions=False
+2026-01-26 22:26:07 | INFO | P02 | START main()
+2026-01-26 22:26:07 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-26 22:26:07 | INFO | P02 | Starting quarter: 1
+2026-01-26 22:26:07 | INFO | P02 | Ending quarter: 4
+2026-01-26 22:26:07 | INFO | P02 | WROTE file: case_quarter_1.txt
+2026-01-26 22:26:07 | INFO | P02 | WROTE file: case_quarter_2.txt
+2026-01-26 22:26:07 | INFO | P02 | WROTE file: case_quarter_3.txt
+2026-01-26 22:26:07 | INFO | P02 | WROTE file: case_quarter_4.txt
+2026-01-26 22:26:07 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-26 22:26:07 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 22:26:07 | INFO | P02 | WROTE file: case_dog.txt
+2026-01-26 22:26:07 | INFO | P02 | WROTE file: case_cat.txt
+2026-01-26 22:26:07 | INFO | P02 | WROTE file: case_fish.txt
+2026-01-26 22:26:07 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-26 22:26:07 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-26 22:26:07 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-26 22:26:07 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-26 22:26:07 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 22:26:07 | INFO | P02 | WROTE file: case_favorite_dog.txt
+2026-01-26 22:26:07 | INFO | P02 | WROTE file: case_favorite_cat.txt
+2026-01-26 22:26:07 | INFO | P02 | WROTE file: case_favorite_fish.txt
+2026-01-26 22:26:07 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-26 22:26:07 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-26 22:26:07 | INFO | P02 | Waiting seconds between files: 1
+2026-01-26 22:26:07 | INFO | P02 | Number of files to create: 3
+2026-01-26 22:26:07 | INFO | P02 | WROTE file: case_01.txt
+2026-01-26 22:26:07 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 22:26:08 | INFO | P02 | WROTE file: case_02.txt
+2026-01-26 22:26:08 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 22:26:09 | INFO | P02 | WROTE file: case_03.txt
+2026-01-26 22:26:09 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 22:26:10 | INFO | P02 | END main()
+2026-01-26 22:51:50 | INFO | P02 | === RUN START ===
+2026-01-26 22:51:50 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-26 22:51:50 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-26 22:51:50 | INFO | P02 | python=3.14.2
+2026-01-26 22:51:50 | INFO | P02 | os=Windows 11
+2026-01-26 22:51:50 | INFO | P02 | shell=powershell
+2026-01-26 22:51:50 | INFO | P02 | cwd=.
+2026-01-26 22:51:50 | INFO | P02 | github_actions=False
+2026-01-26 22:51:50 | INFO | P02 | START main()
+2026-01-26 22:51:50 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-26 22:51:50 | INFO | P02 | Starting quarter: 1
+2026-01-26 22:51:50 | INFO | P02 | Ending quarter: 4
+2026-01-26 22:51:50 | INFO | P02 | WROTE file: case_quarter_1.txt
+2026-01-26 22:51:50 | INFO | P02 | WROTE file: case_quarter_2.txt
+2026-01-26 22:51:50 | INFO | P02 | WROTE file: case_quarter_3.txt
+2026-01-26 22:51:50 | INFO | P02 | WROTE file: case_quarter_4.txt
+2026-01-26 22:51:50 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-26 22:51:50 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 22:51:50 | INFO | P02 | WROTE file: case_dog.txt
+2026-01-26 22:51:50 | INFO | P02 | WROTE file: case_cat.txt
+2026-01-26 22:51:50 | INFO | P02 | WROTE file: case_fish.txt
+2026-01-26 22:51:50 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-26 22:51:50 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-26 22:51:50 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-26 22:51:50 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-26 22:51:50 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 22:51:50 | INFO | P02 | WROTE file: case_favorite_dog.txt
+2026-01-26 22:51:50 | INFO | P02 | WROTE file: case_favorite_cat.txt
+2026-01-26 22:51:50 | INFO | P02 | WROTE file: case_favorite_fish.txt
+2026-01-26 22:51:50 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-26 22:51:50 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-26 22:51:50 | INFO | P02 | Waiting seconds between files: 1
+2026-01-26 22:51:50 | INFO | P02 | Number of files to create: 3
+2026-01-26 22:51:50 | INFO | P02 | WROTE file: case_01.txt
+2026-01-26 22:51:50 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 22:51:51 | INFO | P02 | WROTE file: case_02.txt
+2026-01-26 22:51:51 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 22:51:52 | INFO | P02 | WROTE file: case_03.txt
+2026-01-26 22:51:52 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 22:51:53 | INFO | P02 | END main()
+2026-01-26 22:58:50 | INFO | P02 | === RUN START ===
+2026-01-26 22:58:50 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-26 22:58:50 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-26 22:58:50 | INFO | P02 | python=3.14.2
+2026-01-26 22:58:50 | INFO | P02 | os=Windows 11
+2026-01-26 22:58:50 | INFO | P02 | shell=powershell
+2026-01-26 22:58:50 | INFO | P02 | cwd=.
+2026-01-26 22:58:50 | INFO | P02 | github_actions=False
+2026-01-26 22:58:50 | INFO | P02 | START main()
+2026-01-26 22:58:50 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-26 22:58:50 | INFO | P02 | Starting quarter: 1
+2026-01-26 22:58:50 | INFO | P02 | Ending quarter: 4
+2026-01-26 22:58:50 | INFO | P02 | WROTE file: case_quarter_1.txt
+2026-01-26 22:58:50 | INFO | P02 | WROTE file: case_quarter_2.txt
+2026-01-26 22:58:50 | INFO | P02 | WROTE file: case_quarter_3.txt
+2026-01-26 22:58:50 | INFO | P02 | WROTE file: case_quarter_4.txt
+2026-01-26 22:58:50 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-26 22:58:50 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 22:58:50 | INFO | P02 | WROTE file: case_dog.txt
+2026-01-26 22:58:50 | INFO | P02 | WROTE file: case_cat.txt
+2026-01-26 22:58:50 | INFO | P02 | WROTE file: case_fish.txt
+2026-01-26 22:58:50 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-26 22:58:50 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-26 22:58:50 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-26 22:58:50 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-26 22:58:50 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 22:58:50 | INFO | P02 | WROTE file: case_favorite_dog.txt
+2026-01-26 22:58:50 | INFO | P02 | WROTE file: case_favorite_cat.txt
+2026-01-26 22:58:50 | INFO | P02 | WROTE file: case_favorite_fish.txt
+2026-01-26 22:58:50 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-26 22:58:50 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-26 22:58:50 | INFO | P02 | Waiting seconds between files: 1
+2026-01-26 22:58:50 | INFO | P02 | Number of files to create: 3
+2026-01-26 22:58:50 | INFO | P02 | WROTE file: case_01.txt
+2026-01-26 22:58:50 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 22:58:51 | INFO | P02 | WROTE file: case_02.txt
+2026-01-26 22:58:51 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 22:58:52 | INFO | P02 | WROTE file: case_03.txt
+2026-01-26 22:58:52 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 22:58:53 | INFO | P02 | END main()
+2026-01-26 23:00:43 | INFO | P02 | === RUN START ===
+2026-01-26 23:00:43 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-26 23:00:43 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-26 23:00:43 | INFO | P02 | python=3.14.2
+2026-01-26 23:00:43 | INFO | P02 | os=Windows 11
+2026-01-26 23:00:43 | INFO | P02 | shell=powershell
+2026-01-26 23:00:43 | INFO | P02 | cwd=.
+2026-01-26 23:00:43 | INFO | P02 | github_actions=False
+2026-01-26 23:00:43 | INFO | P02 | START main()
+2026-01-26 23:00:43 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-26 23:00:43 | INFO | P02 | Starting quarter: 1
+2026-01-26 23:00:43 | INFO | P02 | Ending quarter: 4
+2026-01-26 23:00:43 | INFO | P02 | WROTE file: case_quarter_1.txt
+2026-01-26 23:00:43 | INFO | P02 | WROTE file: case_quarter_2.txt
+2026-01-26 23:00:43 | INFO | P02 | WROTE file: case_quarter_3.txt
+2026-01-26 23:00:43 | INFO | P02 | WROTE file: case_quarter_4.txt
+2026-01-26 23:00:43 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-26 23:00:43 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 23:00:43 | INFO | P02 | WROTE file: case_dog.txt
+2026-01-26 23:00:43 | INFO | P02 | WROTE file: case_cat.txt
+2026-01-26 23:00:43 | INFO | P02 | WROTE file: case_fish.txt
+2026-01-26 23:00:43 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-26 23:00:43 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-26 23:00:43 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-26 23:00:43 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-26 23:00:43 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-26 23:00:43 | INFO | P02 | WROTE file: case_favorite_dog.txt
+2026-01-26 23:00:43 | INFO | P02 | WROTE file: case_favorite_cat.txt
+2026-01-26 23:00:43 | INFO | P02 | WROTE file: case_favorite_fish.txt
+2026-01-26 23:00:43 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-26 23:00:43 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-26 23:00:43 | INFO | P02 | Waiting seconds between files: 1
+2026-01-26 23:00:43 | INFO | P02 | Number of files to create: 3
+2026-01-26 23:00:43 | INFO | P02 | WROTE file: case_01.txt
+2026-01-26 23:00:43 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 23:00:44 | INFO | P02 | WROTE file: case_02.txt
+2026-01-26 23:00:44 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 23:00:45 | INFO | P02 | WROTE file: case_03.txt
+2026-01-26 23:00:45 | INFO | P02 | Waiting 1 seconds...
+2026-01-26 23:00:46 | INFO | P02 | END main()
+2026-01-26 23:05:23 | INFO | P02 | RUNNING: app_danielson.py
+2026-01-26 23:05:23 | INFO | P02 | === RUN START ===
+2026-01-26 23:05:23 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-26 23:05:23 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-26 23:05:23 | INFO | P02 | python=3.14.2
+2026-01-26 23:05:24 | INFO | P02 | os=Windows 11
+2026-01-26 23:05:24 | INFO | P02 | shell=powershell
+2026-01-26 23:05:24 | INFO | P02 | cwd=.
+2026-01-26 23:05:24 | INFO | P02 | github_actions=False
+2026-01-26 23:05:24 | INFO | P02 | START main()
+2026-01-26 23:05:24 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_1.txt
+2026-01-26 23:05:24 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:05:34 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_2.txt
+2026-01-26 23:05:34 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:05:44 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_3.txt
+2026-01-26 23:05:44 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:05:54 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_4.txt
+2026-01-26 23:05:54 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:06:04 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_5.txt
+2026-01-26 23:06:04 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:06:14 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_6.txt
+2026-01-26 23:06:14 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:06:24 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_7.txt
+2026-01-26 23:06:24 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:06:34 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_8.txt
+2026-01-26 23:06:34 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:06:44 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_9.txt
+2026-01-26 23:06:44 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:06:54 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_10.txt
+2026-01-26 23:06:54 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:07:04 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_11.txt
+2026-01-26 23:07:04 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:07:14 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_12.txt
+2026-01-26 23:07:14 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:07:24 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_13.txt
+2026-01-26 23:07:24 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:07:34 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_14.txt
+2026-01-26 23:07:34 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:07:44 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_15.txt
+2026-01-26 23:07:44 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:07:54 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_16.txt
+2026-01-26 23:07:54 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:08:04 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_17.txt
+2026-01-26 23:08:04 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:08:14 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_18.txt
+2026-01-26 23:08:14 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:08:24 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_19.txt
+2026-01-26 23:08:24 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:08:34 | INFO | P02 | END main()
+2026-01-26 23:10:07 | INFO | P02 | RUNNING: app_danielson.py
+2026-01-26 23:10:07 | INFO | P02 | === RUN START ===
+2026-01-26 23:10:07 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-26 23:10:07 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-26 23:10:07 | INFO | P02 | python=3.14.2
+2026-01-26 23:10:07 | INFO | P02 | os=Windows 11
+2026-01-26 23:10:07 | INFO | P02 | shell=powershell
+2026-01-26 23:10:07 | INFO | P02 | cwd=.
+2026-01-26 23:10:07 | INFO | P02 | github_actions=False
+2026-01-26 23:10:07 | INFO | P02 | START main()
+2026-01-26 23:10:07 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_1.txt
+2026-01-26 23:10:07 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:10:17 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_2.txt
+2026-01-26 23:10:17 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:10:27 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_3.txt
+2026-01-26 23:10:27 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:10:37 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_4.txt
+2026-01-26 23:10:37 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:10:47 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_5.txt
+2026-01-26 23:10:47 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:10:57 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_6.txt
+2026-01-26 23:10:57 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:11:07 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_7.txt
+2026-01-26 23:11:07 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:11:17 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_8.txt
+2026-01-26 23:11:17 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:11:27 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_9.txt
+2026-01-26 23:11:27 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:11:37 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_10.txt
+2026-01-26 23:11:37 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:11:47 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_11.txt
+2026-01-26 23:11:47 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:11:57 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_12.txt
+2026-01-26 23:11:57 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:12:07 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_13.txt
+2026-01-26 23:12:07 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:12:17 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_14.txt
+2026-01-26 23:12:17 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:12:27 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_15.txt
+2026-01-26 23:12:27 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:12:37 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_16.txt
+2026-01-26 23:12:37 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:12:47 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_17.txt
+2026-01-26 23:12:47 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:12:57 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_18.txt
+2026-01-26 23:12:57 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:13:08 | INFO | P02 | WROTE file: Danielson_Tutoring_Session_19.txt
+2026-01-26 23:13:08 | INFO | P02 | Waiting 10 seconds...
+2026-01-26 23:13:18 | INFO | P02 | END main()
